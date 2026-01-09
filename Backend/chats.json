@@ -1,0 +1,42 @@
+{
+  "chat_20260105-202432": {
+    "fileName": "Suhas_Ramesha_CV.pdf",
+    "createdAt": "2026-01-05T14:56:22.979530",
+    "lastMessage": "Hello! How can I assist you today?",
+    "messageCount": 2,
+    "messages": [
+      {
+        "type": "human",
+        "text": "Hi"
+      },
+      {
+        "type": "ai",
+        "text": "Hello! How can I assist you today?"
+      }
+    ]
+  },
+  "chat_20260105-202623": {
+    "fileName": "Suhas_Ramesha_CV.pdf",
+    "createdAt": "2026-01-05T14:56:29.812353",
+    "lastMessage": "This document is the Curriculum Vitae (CV) of **Suhas Ramesha**.\n\nHere's a summary of the information presented:\n\n*   **Contact Information:** Suhas is based in Bangalore, India, and provides an email, phone number, LinkedIn profile, and GitHub profile.\n*   **Objective:** Suhas is seeking an internship to apply skills in AI, data analysis, and full-stack development to contribute to research and infrastructure projects.\n*   **Education:**\n    *   Currently pursuing a B.E. in Artificial Intelligence and Machine Learning at MVJ College of Engineering, Bangalore (Oct 2023 - Oct 2027).\n    *   Completed PUC - PCMB at St. Joseph's Pre-University College, Bangalore (Apr 2021 - Mar 2023).\n*   **Technical Skills:**\n    *   **Languages:** Python, C, C++, SQL, JavaScript, HTML, CSS\n    *   **Technologies:** React.js, Flask, OpenCV, TensorFlow, MongoDB, D3.js\n    *   **Tools:** Postman, Tableau, Streamlit, Git\n    *   **Domains:** Data Analysis, Machine Learning, AI Model Development, CRM Automation\n*   **Experience:**\n    *   **Data Analyst Intern at Abhyaz (Jan 2025 - Apr 2027):** Extracted and organized data, managed Zoho CRM, cleaned and enriched Zoho Recruit leads.\n    *   **Video Editor at Toriox Private Limited (Jun 2024 - Sep 2024):** Designed automated content creation strategies, produced and edited YouTube videos.\n*   **Projects:**\n    *   **COVID Data Analytics App:** Full-stack React-Node-MongoDB app with OAuth 2.0, D3.js visualizations, Pandas, and Matplotlib.\n    *   **Face Recognition System:** Flask + React app using OpenCV and TensorFlow for real-time face detection.\n    *   **MediBot - AI Health Advisor:** ML-based app (Python, Streamlit) for disease prediction and precautions.\n    *   **Patent Search Agent (Code Vipassana Project):** Used LangChain, Vertex AI, AlloyDB, and GCP Reasoning Engine for intelligent retrieval.\n*   **Certifications:** Postman Student Expert, Develop GenAI Apps with Gemini & Streamlit (Google Cloud), Prompt Design in Vertex AI (Google Cloud), Python for Beginners (DeepLearning.AI), Python Courses (Kaggle, Cognitive Class).\n*   **Extra-curricular Activities:** Completed Software Engineering Job Simulation (Goldman Sachs), Completed Code Vipassana Season 7 (Google Developer Group Kochi), Presented AI model at Vertex X Tech Fest (MVJCE).",
+    "messageCount": 4,
+    "messages": [
+      {
+        "type": "human",
+        "text": "Hi"
+      },
+      {
+        "type": "ai",
+        "text": "Hello! How can I assist you today?"
+      },
+      {
+        "type": "human",
+        "text": "tell me about the document"
+      },
+      {
+        "type": "ai",
+        "text": "This document is the Curriculum Vitae (CV) of **Suhas Ramesha**.\n\nHere's a summary of the information presented:\n\n*   **Contact Information:** Suhas is based in Bangalore, India, and provides an email, phone number, LinkedIn profile, and GitHub profile.\n*   **Objective:** Suhas is seeking an internship to apply skills in AI, data analysis, and full-stack development to contribute to research and infrastructure projects.\n*   **Education:**\n    *   Currently pursuing a B.E. in Artificial Intelligence and Machine Learning at MVJ College of Engineering, Bangalore (Oct 2023 - Oct 2027).\n    *   Completed PUC - PCMB at St. Joseph's Pre-University College, Bangalore (Apr 2021 - Mar 2023).\n*   **Technical Skills:**\n    *   **Languages:** Python, C, C++, SQL, JavaScript, HTML, CSS\n    *   **Technologies:** React.js, Flask, OpenCV, TensorFlow, MongoDB, D3.js\n    *   **Tools:** Postman, Tableau, Streamlit, Git\n    *   **Domains:** Data Analysis, Machine Learning, AI Model Development, CRM Automation\n*   **Experience:**\n    *   **Data Analyst Intern at Abhyaz (Jan 2025 - Apr 2027):** Extracted and organized data, managed Zoho CRM, cleaned and enriched Zoho Recruit leads.\n    *   **Video Editor at Toriox Private Limited (Jun 2024 - Sep 2024):** Designed automated content creation strategies, produced and edited YouTube videos.\n*   **Projects:**\n    *   **COVID Data Analytics App:** Full-stack React-Node-MongoDB app with OAuth 2.0, D3.js visualizations, Pandas, and Matplotlib.\n    *   **Face Recognition System:** Flask + React app using OpenCV and TensorFlow for real-time face detection.\n    *   **MediBot - AI Health Advisor:** ML-based app (Python, Streamlit) for disease prediction and precautions.\n    *   **Patent Search Agent (Code Vipassana Project):** Used LangChain, Vertex AI, AlloyDB, and GCP Reasoning Engine for intelligent retrieval.\n*   **Certifications:** Postman Student Expert, Develop GenAI Apps with Gemini & Streamlit (Google Cloud), Prompt Design in Vertex AI (Google Cloud), Python for Beginners (DeepLearning.AI), Python Courses (Kaggle, Cognitive Class).\n*   **Extra-curricular Activities:** Completed Software Engineering Job Simulation (Goldman Sachs), Completed Code Vipassana Season 7 (Google Developer Group Kochi), Presented AI model at Vertex X Tech Fest (MVJCE)."
+      }
+    ]
+  }
+}

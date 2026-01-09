@@ -1,0 +1,16 @@
+langchain-text-splitters
+langchain-community
+langchain[google-genai] 
+langchain-huggingface 
+langchain-chroma
+langgraph 
+fastapi 
+uvicorn 
+firebase-admin 
+slowapi 
+langchain-core 
+python-dotenv
+sentence-transformers 
+python-multipart 
+pypdf
+requests
